@@ -1,0 +1,15 @@
+# Maven
+Maven-Project/target/
+
+# Gradle
+Gradle-Project/.gradle/
+Gradle-Project/build/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Java
+*.class
+*.jar
