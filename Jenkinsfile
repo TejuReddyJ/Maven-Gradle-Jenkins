@@ -4,7 +4,7 @@ pipeline {
     parameters {
         choice(
             name: 'PROJECT_DIR',
-            choices: ['Maven-Project', 'Gradle-Project'],
+            choices: ['Maven-Project', 'Gradle-Project', 'Invalid-Project'],
             description: 'Select the project to build'
         )
     }
